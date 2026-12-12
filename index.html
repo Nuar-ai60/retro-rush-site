@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="uk"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Retro Rush</title>
+<link rel="icon" href="img/icon.png">
+<meta name="claude:search" content="Сайт мобільної гри Retro Rush: відкрите місто Vice City у стилі неонового Маямі 80-х, вид згори і 3D від першої особи. Скріншоти, сюжет про Клінта Кірка, можливості гри, керування та кнопка завантаження APK для Android. Ігровий лендинг у стилі ретровейв.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#120a24;--bg2:#1b1035;--ink:#f6ecff;--mut:#c3b4e0;--pink:#ff3c96;--cyan:#35d9ff;--sun:#ffb347;--line:#ffffff1f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Russo One",Manrope,sans-serif;font-weight:400;line-height:1.08;margin:0}
+h2{font-size:clamp(30px,5vw,48px)}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:12px 22px;border-radius:12px;border:0;font:800 16px Manrope,sans-serif;cursor:pointer;text-decoration:none;color:#fff;background:var(--pink);box-shadow:0 8px 28px #ff3c9655}
+.btn.ghost{background:transparent;box-shadow:inset 0 0 0 2px var(--cyan);color:var(--cyan)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+section{padding:88px 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+
+<style>
+nav{position:sticky;top:0;z-index:10;background:#120a24e6;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:18px;height:64px}
+nav .logo{display:flex;align-items:center;gap:10px;font-family:"Russo One";font-size:20px;text-decoration:none}
+nav .logo .ico{width:36px;height:36px;border-radius:9px}
+nav .links{display:flex;gap:20px;margin-left:auto;font-weight:600;color:var(--mut)}
+nav .links a{text-decoration:none}nav .links a:hover{color:var(--ink)}
+nav .btn{min-height:40px;padding:8px 16px;font-size:14px}
+@media(max-width:760px){nav .links{display:none}nav .btn{margin-left:auto}}
+</style>
+<nav><div class="wrap">
+<a class="logo" href="#top"><img class="ico" src="img/icon.png" alt="">Retro Rush</a>
+<div class="links"><a href="#features">Можливості</a><a href="#story">Сюжет</a><a href="#gallery">Скріншоти</a><a href="#controls">Керування</a></div>
+<a class="btn" href="#download">Завантажити</a>
+</div></nav>
+
+<style>
+.hero{position:relative;padding:0;background:linear-gradient(180deg,#120a24 0%,#3a1250 55%,#ff3c96 140%);overflow:hidden}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:38%;background:repeating-linear-gradient(90deg,#35d9ff22 0 1px,transparent 1px 64px),repeating-linear-gradient(0deg,#35d9ff22 0 1px,transparent 1px 32px);transform:perspective(300px) rotateX(55deg);transform-origin:bottom;pointer-events:none}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:center;padding-top:64px;padding-bottom:88px}
+.hero .ver{display:inline-block;padding:4px 12px;border-radius:99px;background:#35d9ff22;color:var(--cyan);font-weight:800;font-size:14px}
+.hero h1{font-size:clamp(52px,9vw,104px);margin:14px 0 6px;color:#fff;text-shadow:0 0 30px #ff3c96aa}
+.hero p.lead{font-size:clamp(17px,2vw,20px);color:#ecdcff;max-width:30em;margin:0 0 26px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero .facts{display:flex;flex-wrap:wrap;gap:22px;margin-top:30px;color:var(--mut);font-size:14px}
+.hero .facts b{display:block;font:400 26px "Russo One";color:var(--ink)}
+.shot{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 30px 80px #0009,0 0 0 2px #ff3c9688;aspect-ratio:915/412;background:#000}
+.shot img{width:100%;height:100%;object-fit:cover;display:block}
+.hero .shot{transform:rotate(1.5deg)}
+.hero .shot2{position:absolute;width:42%;right:-14px;bottom:-40px;transform:rotate(-4deg);box-shadow:0 20px 50px #000a,0 0 0 2px #35d9ff99}
+.hero .pics{position:relative}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .shot2{right:0;bottom:-30px}}
+</style>
+<header class="hero" id="top"><div class="wrap">
+<div>
+<span class="ver">Android · версія 4.22</span>
+<h1>Retro Rush</h1>
+<p class="lead">Ціле неонове місто в кишені. Клінт Кірк вийшов на волю після чотирьох років — а Vice City зовсім не чекав на його повернення.</p>
+<div class="cta"><a class="btn" href="#download">Завантажити APK</a><a class="btn ghost" href="#gallery">Дивитись скріншоти</a></div>
+<div class="facts"><div><b>3 міста</b>на мапі ~3 × 2,4 км</div><div><b>2D + 3D</b>вид згори і від першої особи</div><div><b>Офлайн</b>грається без інтернету</div></div>
+</div>
+<div class="pics">
+<div class="shot"><img src="img/drive.jpg" alt="Спорткар на нічній вулиці South Beach, вид згори з сенсорним керуванням"></div>
+<div class="shot shot2"><img src="img/3d.jpg" alt="3D-режим: машина на неоновій вулиці"></div>
+</div>
+</div></header>
+
+<style>
+#features{background:var(--bg)}
+.sub{color:var(--mut);max-width:40em;margin:14px 0 40px;font-size:17px}
+.big{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center;margin-bottom:72px}
+.big.rev .shot{order:2}
+.big h3{font-size:clamp(24px,3vw,34px);margin-bottom:12px}
+.big h3 span{color:var(--pink)}
+.big p{color:var(--mut);margin:0 0 14px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{padding:5px 12px;border-radius:99px;background:var(--bg2);border:1px solid var(--line);font-size:14px;font-weight:600}
+@media(max-width:860px){.big{grid-template-columns:minmax(0,1fr);gap:22px}.big.rev .shot{order:0}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.card{padding:22px;border-radius:16px;background:var(--bg2);border:1px solid var(--line)}
+.card h4{margin:0 0 6px;font-size:18px;color:var(--cyan)}
+.card p{margin:0;color:var(--mut);font-size:15px}
+</style>
+<section id="features"><div class="wrap">
+<h2>Що чекає у Vice City</h2>
+<p class="sub">Відкритий світ, де можна кермувати, стріляти, грабувати, танцювати в клубі й грати в тетріс на офісному комп'ютері — і все це на телефоні.</p>
+
+<div class="big"><div class="shot"><img src="img/map.jpg" alt="Велика мапа Vice City з районами і позначками"></div>
+<div><h3>Величезна мапа <span>Vice City</span></h3>
+<p>Три міста, сільська місцевість, острови-кі та військова база. Від Vice Beach і Даунтауну до Еверглейдс і Florida Keys. GPS прокладає маршрут дорогами до будь-якої мітки, а мінімапа показує місії, магазини й поліцію.</p>
+<div class="tags"><span>Vice Beach</span><span>Little Havana</span><span>Downtown</span><span>Coral Gables</span><span>Key Biscayne</span><span>Everglades</span></div></div></div>
+
+<div class="big rev"><div class="shot"><img src="img/police.jpg" alt="Розшук на п'ять зірок: гелікоптер світить прожектором на машину гравця"></div>
+<div><h3>Розшук на <span>п'ять зірок</span></h3>
+<p>Що більше шуму — то серйозніша погоня: патрульні машини, хвилі підкріплення, гелікоптер із прожектором і навіть катери на воді. Копи заходять слідом у будівлі, тож сховатися не так просто.</p>
+<div class="tags"><span>Drive-by</span><span>Гелікоптери</span><span>Поліцейські катери</span><span>Хвилі підкріплення</span></div></div></div>
+
+<div class="big"><div class="shot"><img src="img/3d2.jpg" alt="Машина на набережній у 3D-режимі"></div>
+<div><h3>Перемикайся в <span>3D</span> одним дотиком</h3>
+<p>Кнопка «3D» перетворює вид згори на нічне Маямі від першої особи: неонові вітрини, пальми, ліхтарі, будинки з освітленими вікнами. Інтер'єри теж стають тривимірними.</p>
+<div class="tags"><span>Вид від першої особи</span><span>Неонова ніч</span><span>3D-інтер'єри</span></div></div></div>
+
+<div class="grid">
+<div class="card"><h4>Пограбування</h4><p>Банківське сховище, ювелірні вітрини й сейфи корпорацій. Для найміцніших знадобиться C4 — і швидкі ноги.</p></div>
+<div class="card"><h4>Транспорт</h4><p>Авто з тюнінгом і фарбою, катери, а на військовій базі — танк і літак, що злітає на 108 км/год.</p></div>
+<div class="card"><h4>Нічні клуби</h4><p>Живий натовп, DJ, бармен і охоронець. Коктейль за $100–200 — і світ хитається до двох хвилин.</p></div>
+<div class="card"><h4>Казино</h4><p>Слоти, карткові столи й рулетка — від подвоєння ставки до виграшу ×100.</p></div>
+<div class="card"><h4>ViceOS 95</h4><p>Сядь за будь-який офісний комп'ютер: Snake, Tetris, Pong, Breakout, Сапер і шахи проти чотирьох суперників.</p></div>
+<div class="card"><h4>Гардероб</h4><p>Магазин VICE OUTFITTERS з 3D-подіумом: від бомбера й гавайки до смокінгу та неонової кібер-куртки.</p></div>
+<div class="card"><h4>Таксі і GPS</h4><p>Постав мітку на мапі, виклич жовте таксі — і воно саме довезе куди треба.</p></div>
+<div class="card"><h4>Радіо</h4><p>Кілька станцій у машині — G-funk, синтвейв та інші, а пішки грає спокійний лоу-фай.</p></div>
+</div>
+</div></section>
+
+<style>
+#story{background:linear-gradient(180deg,var(--bg2),#2a0f3d)}
+#story .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+#story blockquote{margin:24px 0;padding:18px 22px;border-left:4px solid var(--pink);background:#0004;border-radius:0 12px 12px 0;font-size:18px}
+#story p{color:var(--mut)}
+.cast{display:grid;gap:12px}
+.who{display:flex;gap:16px;align-items:center;padding:16px;border-radius:14px;background:#0003;border:1px solid var(--line)}
+.who i{flex:none;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font:400 22px "Russo One";font-style:normal;color:#120a24}
+.who b{display:block;font-size:17px}.who span{color:var(--mut);font-size:15px}
+@media(max-width:860px){#story .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="story"><div class="wrap">
+<div>
+<h2>Сюжет: історія Клінта Кірка</h2>
+<blockquote>«Vice Beach. Перший ранок свободи за чотири роки.»</blockquote>
+<p>Клінт повертається додому й дізнається, що поки його не було, будинком заволодів хтось на ім'я Барра. Старий друг Рей кличе в свій гараж MIAMI CARZ — і з цього починається ланцюжок місій: повернути борги, викрасти червоний спорткар, відірватися від поліції й зрозуміти, кому в цьому місті ще можна довіряти.</p>
+<p>Сюжетні місії позначені на мапі літерою «K», а між ними можна вільно досліджувати місто, підробляти таксистом і заробляти на нерухомість.</p>
+</div>
+<div class="cast">
+<div class="who"><i style="background:var(--pink)">К</i><div><b>Клінт Кірк</b><span>Головний герой. Щойно вийшов на волю.</span></div></div>
+<div class="who"><i style="background:var(--cyan)">Р</i><div><b>Рей Моралес</b><span>Друг і власник гаража. Вдає, що не хвилюється за Клінта.</span></div></div>
+<div class="who"><i style="background:var(--sun)">Л</i><div><b>Лена</b><span>Знається на сигналізаціях. Копи — вже твоя проблема.</span></div></div>
+<div class="who"><i style="background:#b48cff">Б</i><div><b>Барра</b><span>Той, хто забрав дім Клінта і чиї люди тримають район.</span></div></div>
+</div>
+</div></section>
+
+<style>
+#gallery .row{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-color:var(--pink) transparent}
+#gallery figure{flex:0 0 min(86%,720px);margin:0;scroll-snap-align:center}
+#gallery figcaption{margin-top:10px;color:var(--mut);font-size:15px}
+#gallery .head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:28px;flex-wrap:wrap}
+#gallery .arr{display:flex;gap:10px}
+#gallery .arr button{width:48px;height:48px;border-radius:50%;border:2px solid var(--cyan);background:transparent;color:var(--cyan);font-size:22px;cursor:pointer}
+</style>
+<section id="gallery"><div class="wrap">
+<div class="head"><h2>Скріншоти</h2><div class="arr"><button id="prev" aria-label="Попередній">‹</button><button id="next" aria-label="Наступний">›</button></div></div>
+<div class="row" id="row" tabindex="0"></div>
+</div></section>
+
+<style>
+#controls{background:var(--bg2)}
+.ctl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin-top:36px}
+.ctl .card h3{font-size:22px;margin-bottom:14px}
+.ctl ul{list-style:none;margin:0;padding:0}
+.ctl li{display:flex;gap:12px;padding:9px 0;border-top:1px solid var(--line);font-size:15px}
+.ctl kbd{flex:none;min-width:96px;font:800 13px Manrope;color:var(--cyan)}
+@media(max-width:760px){.ctl{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="controls"><div class="wrap">
+<h2>Керування</h2>
+<p class="sub" style="margin-bottom:0">На телефоні — сенсорні стіки й кнопки, які можна перетягнути куди зручно в налаштуваннях. Мова гри — українська або англійська.</p>
+<div class="ctl">
+<div class="card"><h3>Пішки</h3><ul>
+<li><kbd>Лівий стік</kbd>рух</li><li><kbd>Правий стік</kbd>приціл і атака</li><li><kbd>ДІЯ</kbd>сісти в авто, увійти, взаємодіяти</li><li><kbd>Зброя</kbd>кулаки, пістолет та інше</li><li><kbd>КАРТА</kbd>мапа і мітка для GPS</li>
+</ul></div>
+<div class="card"><h3>У машині</h3><ul>
+<li><kbd>Газ / гальмо</kbd>розгін і гальмування</li><li><kbd>Кермо</kbd>повороти</li><li><kbd>DRIVE-BY</kbd>висунутися з вікна і стріляти</li><li><kbd>СИГНАЛ</kbd>клаксон</li><li><kbd>РАДІО</kbd>перемкнути станцію</li>
+</ul></div>
+</div>
+</div></section>
+
+<style>
+#download{background:linear-gradient(135deg,#ff3c96,#7a2cff 70%,#35d9ff);color:#fff;text-align:center}
+#download .ico{width:112px;height:112px;border-radius:26px;box-shadow:0 14px 40px #0006}
+#download h2{margin:22px 0 10px}
+#download p{max-width:34em;margin:0 auto 26px;font-size:17px;color:#fff}
+#download .btn{background:#fff;color:#7a1550;box-shadow:0 10px 30px #0005;font-size:18px;min-height:56px}
+#download .spec{display:flex;justify-content:center;flex-wrap:wrap;gap:10px 28px;margin-top:26px;font-weight:600}
+#download small{display:block;margin-top:18px;opacity:.85;font-size:14px}
+#download .dshots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:1040px;margin:40px auto 0}
+#download .dshots a{display:block;border-radius:12px;overflow:hidden;box-shadow:0 10px 30px #0005,0 0 0 2px #ffffff55;aspect-ratio:915/412;background:#000;transition:transform .15s}
+#download .dshots a:hover{transform:translateY(-3px)}
+#download .dshots img{width:100%;height:100%;object-fit:cover;display:block}
+#download .dcap{margin:14px 0 0;font-size:14px;opacity:.9}
+@media(max-width:700px){#download .dshots{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
+</style>
+<section id="download"><div class="wrap">
+<img class="ico" src="img/icon.png" alt="Іконка Retro Rush">
+<h2>Грай уже зараз</h2>
+<p>Завантаж APK, відкрий файл на телефоні й дозволь встановлення з цього джерела, якщо Android попросить.</p>
+<a class="btn" id="dl" href="Retro-Rush-v4.22.apk" download="Retro-Rush-v4.22.apk" type="application/vnd.android.package-archive">Завантажити Retro-Rush-v4.22.apk · 0,9 МБ</a>
+<small id="dlmsg" aria-live="polite"></small>
+<div class="spec"><span>Версія 4.22</span><span>Для Android</span><span>Без інтернету</span><span>UA / EN</span></div>
+<div class="dshots">
+<a href="img/drive.jpg" target="_blank"><img loading="lazy" src="img/drive.jpg" alt="Скріншот: поїздка нічним South Beach"></a>
+<a href="img/police.jpg" target="_blank"><img loading="lazy" src="img/police.jpg" alt="Скріншот: поліцейський гелікоптер і п'ять зірок розшуку"></a>
+<a href="img/3d2.jpg" target="_blank"><img loading="lazy" src="img/3d2.jpg" alt="Скріншот: 3D-режим на набережній"></a>
+<a href="img/club.jpg" target="_blank"><img loading="lazy" src="img/club.jpg" alt="Скріншот: нічний клуб"></a>
+<a href="img/boat.jpg" target="_blank"><img loading="lazy" src="img/boat.jpg" alt="Скріншот: катер в океані"></a>
+<a href="img/casino.jpg" target="_blank"><img loading="lazy" src="img/casino.jpg" alt="Скріншот: рулетка в казино"></a>
+</div>
+<p class="dcap">Скріншоти з Android-версії 4.22 — саме так гра виглядає на телефоні.</p>
+</div></section>
+
+<style>
+#ios{background:var(--bg2);text-align:center;border-top:1px solid var(--line)}
+#ios .ico{width:96px;height:96px;border-radius:22px;box-shadow:0 0 0 2px var(--cyan),0 14px 40px #0006}
+#ios h2{margin:20px 0 10px}
+#ios>.wrap>p{max-width:36em;margin:0 auto 26px;font-size:17px;color:var(--mut)}
+#ios ol{list-style:none;padding:0;margin:34px auto 0;max-width:900px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;counter-reset:s;text-align:left}
+#ios li{counter-increment:s;background:#ffffff0a;border:1px solid var(--line);border-radius:14px;padding:16px 16px 16px 58px;position:relative;font-size:15px;line-height:1.45}
+#ios li::before{content:counter(s);position:absolute;left:16px;top:14px;width:30px;height:30px;border-radius:50%;background:var(--cyan);color:#0b0718;font-weight:800;display:grid;place-items:center}
+#ios li b{color:var(--ink)}
+#ios small{display:block;margin-top:22px;color:var(--mut);font-size:14px}
+</style>
+<section id="ios"><div class="wrap">
+<img class="ico" src="ios/icon-180.png" alt="Іконка Retro Rush для iPhone">
+<h2>Retro Rush для iPhone</h2>
+<p>На iOS гра працює як застосунок із головного екрана: на весь екран, із сенсорним керуванням і без інтернету після першого запуску.</p>
+<a class="btn ghost" href="ios/index.html">Грати на iPhone / iPad</a>
+<ol>
+<li>Відкрий цю сторінку в <b>Safari</b> і натисни «Грати на iPhone / iPad».</li>
+<li>Торкнись кнопки <b>«Поділитися»</b> (квадрат зі стрілкою вгору).</li>
+<li>Вибери <b>«На початковий екран»</b> і натисни «Додати».</li>
+<li>Запускай Retro Rush з іконки — тримай телефон <b>горизонтально</b>.</li>
+</ol>
+<small>Версія 4.22 · iPhone і iPad · UA / EN</small>
+</div></section>
+
+<style>
+footer{padding:28px 0;color:var(--mut);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+</style>
+<footer><div class="wrap"><span>Retro Rush — інді-гра про неонове Маямі 80-х.</span><a href="#top">Нагору ↑</a></div></footer>
+
+<script>
+{
+const shots=[
+['drive','Нічна поїздка вулицями South Beach — стік, ручник і сигнал під пальцями'],
+['police','П’ять зірок розшуку: гелікоптер тримає машину в прожекторі'],
+['3d','3D-режим: неонові вітрини просто з-за керма'],
+['3d2','Набережна з пальмами в 3D на швидкості 83 км/год'],
+['map','Мапа Vice City: три міста, острови і всі позначки'],
+['club','Нічний клуб «AQUA»: світлий танцпол і живий натовп'],
+['casino','Казино «Biscayne Palace»: рулетка зі ставками до $5 000'],
+['boat','Катер на 92 км/год у відкритому океані'],
+['tank','Танк на військовій базі Fort Dade — постріл з гармати'],
+['jet','Винищувач розганяється по злітній смузі'],
+['viceos','ViceOS 95: Тетріс та ще два десятки програм на офісному ПК'],
+['story','Початок історії: перший ранок Клінта Кірка на волі']];
+const row=document.getElementById('row');
+row.innerHTML=shots.map(([f,c])=>`<figure><div class="shot"><img loading="lazy" src="img/${f}.jpg" alt="${c}"></div><figcaption>${c}</figcaption></figure>`).join('');
+const go=d=>{const w=row.firstElementChild.getBoundingClientRect().width+16;row.scrollBy({left:d*w,behavior:'smooth'})};
+document.getElementById('prev').onclick=()=>go(-1);
+document.getElementById('next').onclick=()=>go(1);
+row.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();go(-1)}if(e.key==='ArrowRight'){e.preventDefault();go(1)}});
+
+const APK_URL='Retro-Rush-v4.22.apk'; // файл APK лежить поруч з index.html
+const dl=document.getElementById('dl'),msg=document.getElementById('dlmsg');
+if(APK_URL){dl.href=APK_URL}
+else{dl.textContent='APK скоро буде тут';msg.textContent='Посилання на завантаження додамо найближчим часом.';
+  document.querySelectorAll('a[href="#download"].btn').forEach(x=>{if(x!==dl)x.textContent=x.textContent.replace('Завантажити APK','Як завантажити')})}
+}
+</script>
+</body></html>
